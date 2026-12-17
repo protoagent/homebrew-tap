@@ -1,8 +1,8 @@
 cask "protoagent" do
-  version "0.8.8"
-  sha256 "7ba650aaf6cc0fcb9eeec5a18daf73e1808d2377fb8290082c86521d0e28ee07"
+  version "0.8.9"
+  sha256 "bad1adc4223b3d6432b0a30660c9f72c640b2df2901c6f6607c76bd36aab4a78"
 
-  url "https://github.com/protoagent/protoagent/releases/download/v0.8.8/protoagent-v0.8.8-aarch64-apple-darwin.zip"
+  url "https://github.com/protoagent/protoagent/releases/download/v0.8.9/protoagent-v0.8.9-aarch64-apple-darwin.zip"
   name "protoagent"
   desc "Native desktop app for managing CLI coding agent sessions"
   homepage "https://protoagent.app"
