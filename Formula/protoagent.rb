@@ -1,15 +1,15 @@
 class Protoagent < Formula
   desc "Native desktop app and daemon for managing CLI coding agent sessions"
   homepage "https://protoagent.app"
-  version "0.8.9"
+  version "0.8.10"
   license "GPL-3.0-only"
 
   depends_on :linux
 
   on_linux do
     on_intel do
-      url "https://github.com/protoagent/protoagent/releases/download/v0.8.9/protoagent-v0.8.9-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "68980b08019850bbf6c20f1f3f8fc9feaf4b85120427ec9b6df5e1145d0b65d8"
+      url "https://github.com/protoagent/protoagent/releases/download/v0.8.10/protoagent-v0.8.10-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "acccb24fb9ba602c6a52da8e7c7dc04935c63c1e3678636e0bdd21f36554f35a"
     end
   end
 
